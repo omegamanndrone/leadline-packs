@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "regions": [
+    {
+      "id": "de",
+      "name": "Delaware",
+      "files": [
+        {
+          "layer": "addresses",
+          "set": "nad",
+          "rank": 1,
+          "path": "de/addresses-nad-f9c6e216ecab.bin",
+          "bytes": 3218491,
+          "sha256": "f9c6e216ecabe4dee21807c7a042747a688e4edc78d0749c99ae9ea7c30ea1ae",
+          "region": "Delaware",
+          "source": "US DOT National Address Database (compiled September 30, 2026)",
+          "newest": "2025-10-17",
+          "fetched": "2026-12-08 11:53",
+          "built": "2026-12-08"
+        },
+        {
+          "layer": "addresses",
+          "set": "firstmap",
+          "rank": 2,
+          "path": "de/addresses-firstmap-6ea5dd86d9f1.bin",
+          "bytes": 60802,
+          "sha256": "6ea5dd86d9f130f183b5aaf8d024b731a86d89e95bd1cef37f092521b1a986e0",
+          "region": "Delaware",
+          "source": "Delaware FirstMap, County Roads and Addresses (the state's copy of the counties' addresses): only those the \"nad\" file lacks",
+          "newest": "2026-05-16",
+          "fetched": "2026-12-08 11:53",
+          "built": "2026-12-10"
+        },
+        {
+          "layer": "controls",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/controls-osm-7a16d4158627.bin",
+          "bytes": 32542,
+          "sha256": "7a16d415862766e827d7ba7beb63339258a8fb7d5101f797042f2aaa987de7f3",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-61603f4c4e80.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "limits",
+          "set": "deldot",
+          "rank": 1,
+          "path": "de/limits-deldot-f4dac59befbc.bin",
+          "bytes": 432329,
+          "sha256": "f4dac59befbcc4918d991d96ce8b5c982fb669d76f5c6e03ad600468f3689178",
+          "region": "Delaware",
+          "source": "DelDOT, by way of Delaware FirstMap (Transportation/DE_Roadways_Main/MapServer/15, SPEED LIMIT)",
+          "fetched": "2026-12-11",
+          "newest": "2026-12-11",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "places",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/places-osm-932b81b8660d.bin",
+          "bytes": 97235,
+          "sha256": "932b81b8660d7d72d60e8fb08fb3e248af72fa077004033d70e7eb0cffbdc532",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "newest": "2026-11-24",
+          "built": "2026-12-08"
+        },
+        {
+          "layer": "places",
+          "set": "firstmap",
+          "rank": 2,
+          "path": "de/places-firstmap-26877f94103c.bin",
+          "bytes": 87283,
+          "sha256": "26877f94103c00204ca2a726b2fbf8981640357bb765ee5ebecff04a008e24ca",
+          "region": "Delaware",
+          "source": "Delaware FirstMap (2026-12-08)",
+          "newest": "2026-12-08",
+          "built": "2026-12-08"
+        },
+        {
+          "layer": "roads",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/roads-osm-61603f4c4e80.bin",
+          "bytes": 5028489,
+          "sha256": "61603f4c4e80cc85a1045121bbc8cfd9d2c09333f2f75013fd554e837e9dd132",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "area": "the map tiles within 10 km of a DE address (National Address Database)",
+          "simplify_m": 0.5,
+          "newest": "2026-11-24",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "turns",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/turns-osm-81c412e07db3.bin",
+          "bytes": 45930,
+          "sha256": "81c412e07db31f1c65d156f5b15ec431c9f5debd32392b6d13addd1bf576cc06",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-61603f4c4e80.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "updated": "2026-12-11"
+}
