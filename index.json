@@ -1,0 +1,1327 @@
+{
+  "format": 1,
+  "regions": [
+    {
+      "id": "de",
+      "name": "Delaware",
+      "files": [
+        {
+          "layer": "addresses",
+          "set": "nad",
+          "rank": 1,
+          "path": "de/addresses-nad-f9c6e216ecab.bin",
+          "bytes": 3218491,
+          "sha256": "f9c6e216ecabe4dee21807c7a042747a688e4edc78d0749c99ae9ea7c30ea1ae",
+          "region": "Delaware",
+          "source": "US DOT National Address Database (compiled September 30, 2026)",
+          "newest": "2025-10-17",
+          "fetched": "2026-12-08 11:53",
+          "built": "2026-12-08"
+        },
+        {
+          "layer": "addresses",
+          "set": "firstmap",
+          "rank": 2,
+          "path": "de/addresses-firstmap-6ea5dd86d9f1.bin",
+          "bytes": 60802,
+          "sha256": "6ea5dd86d9f130f183b5aaf8d024b731a86d89e95bd1cef37f092521b1a986e0",
+          "region": "Delaware",
+          "source": "Delaware FirstMap, County Roads and Addresses (the state's copy of the counties' addresses): only those the \"nad\" file lacks",
+          "newest": "2026-05-16",
+          "fetched": "2026-12-08 11:53",
+          "built": "2026-12-10"
+        },
+        {
+          "layer": "controls",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/controls-osm-7a16d4158627.bin",
+          "bytes": 32542,
+          "sha256": "7a16d415862766e827d7ba7beb63339258a8fb7d5101f797042f2aaa987de7f3",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-61603f4c4e80.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "golf",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/golf-osm-f833a1485ffc.bin",
+          "bytes": 83371,
+          "sha256": "f833a1485ffc2e245ac246bfb614fa738e696d9aace0a59613f49c950be8b897",
+          "region": "Delaware",
+          "source": "OpenStreetMap",
+          "fetched": "2026-11-24",
+          "newest": "2026-11-24",
+          "built": "2026-12-26"
+        },
+        {
+          "layer": "golf",
+          "set": "state",
+          "rank": 2,
+          "path": "de/golf-state-836fb55d9db8.bin",
+          "bytes": 6818,
+          "sha256": "836fb55d9db83c3e7358c98ba44c6c2eedf417bb456c81117624b2993d8d7607",
+          "region": "Delaware",
+          "source": "Delaware FirstMap",
+          "fetched": "2026-12-08",
+          "newest": "2026-12-08",
+          "built": "2026-12-21"
+        },
+        {
+          "layer": "land",
+          "set": "firstmap",
+          "rank": 1,
+          "path": "de/land-firstmap-007d5ff45336.bin",
+          "bytes": 397094,
+          "sha256": "007d5ff45336fe7051d88a3616a0954b736c36ceb77b3813a69e8186cc3d56d1",
+          "region": "Delaware",
+          "source": "Delaware FirstMap (DNREC)",
+          "fetched": "2026-12-08",
+          "newest": "2026-12-08",
+          "built": "2026-12-21"
+        },
+        {
+          "layer": "land",
+          "set": "padus",
+          "rank": 2,
+          "path": "de/land-padus-39fbb91ae578.bin",
+          "bytes": 91993,
+          "sha256": "39fbb91ae5788b9f52a0d9f46fdc61829a022046e0a3e70ee023068f0d8eab63",
+          "region": "Delaware",
+          "source": "USGS PAD-US 4.1",
+          "fetched": "2025-03",
+          "newest": "2025-03",
+          "built": "2026-12-24"
+        },
+        {
+          "layer": "limits",
+          "set": "deldot",
+          "rank": 1,
+          "path": "de/limits-deldot-f4dac59befbc.bin",
+          "bytes": 432329,
+          "sha256": "f4dac59befbcc4918d991d96ce8b5c982fb669d76f5c6e03ad600468f3689178",
+          "region": "Delaware",
+          "source": "DelDOT, by way of Delaware FirstMap (Transportation/DE_Roadways_Main/MapServer/15, SPEED LIMIT)",
+          "fetched": "2026-12-11",
+          "newest": "2026-12-11",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "places",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/places-osm-1d2555a9ead3.bin",
+          "bytes": 613768,
+          "sha256": "1d2555a9ead3fa791da4948f90000ec40af15640df612a6a8ab50b13fbdaf76a",
+          "region": "Delaware",
+          "format": 2,
+          "source": "OpenStreetMap (2026-11-24)",
+          "newest": "2026-11-24",
+          "built": "2026-12-26",
+          "listings": 13118
+        },
+        {
+          "layer": "places",
+          "set": "ours",
+          "rank": 1,
+          "path": "de/places-ours-005795a6d8e0.bin",
+          "bytes": 2430568,
+          "sha256": "005795a6d8e0a0b082446c02536ff3922b164196c042bef5e09606aecedf5ff6",
+          "region": "Delaware",
+          "format": 2,
+          "source": "Overture Maps Foundation, Places (release 2026-11-18.0); All The Places (2026-12-05)",
+          "newest": "2026-12-05",
+          "built": "2026-12-24",
+          "listings": 35342
+        },
+        {
+          "layer": "places",
+          "set": "firstmap",
+          "rank": 2,
+          "path": "de/places-firstmap-67bac56ae39e.bin",
+          "bytes": 126037,
+          "sha256": "67bac56ae39edf0e45a1964a9a2c80d979bc2edbaba7f4b4a0ba8f2cda93e3b7",
+          "region": "Delaware",
+          "source": "Delaware FirstMap (2026-12-08)",
+          "newest": "2026-12-08",
+          "built": "2026-12-24"
+        },
+        {
+          "layer": "roads",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/roads-osm-61603f4c4e80.bin",
+          "bytes": 5028489,
+          "sha256": "61603f4c4e80cc85a1045121bbc8cfd9d2c09333f2f75013fd554e837e9dd132",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "area": "the map tiles within 10 km of a DE address (National Address Database)",
+          "simplify_m": 0.5,
+          "newest": "2026-11-24",
+          "built": "2026-12-11"
+        },
+        {
+          "layer": "turns",
+          "set": "osm",
+          "rank": 1,
+          "path": "de/turns-osm-fc300f4fac54.bin",
+          "bytes": 45796,
+          "sha256": "fc300f4fac548a01633e583cbc66a7b60aeb11b116dd3361ef48248adcbc6908",
+          "region": "Delaware",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-61603f4c4e80.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-23"
+        }
+      ],
+      "outline": [
+        [
+          [
+            39.6598,
+            -75.789
+          ],
+          [
+            38.4601,
+            -75.6937
+          ],
+          [
+            38.4568,
+            -75.6019
+          ],
+          [
+            38.4525,
+            -75.4169
+          ],
+          [
+            38.4512,
+            -75.2321
+          ],
+          [
+            38.4513,
+            -74.9852
+          ],
+          [
+            38.4682,
+            -74.9849
+          ],
+          [
+            38.5198,
+            -74.9888
+          ],
+          [
+            38.5402,
+            -74.9892
+          ],
+          [
+            38.5507,
+            -74.9905
+          ],
+          [
+            38.5577,
+            -74.9925
+          ],
+          [
+            38.5773,
+            -74.9929
+          ],
+          [
+            38.5982,
+            -74.9952
+          ],
+          [
+            38.6121,
+            -74.9956
+          ],
+          [
+            38.619,
+            -74.9969
+          ],
+          [
+            38.6257,
+            -74.9995
+          ],
+          [
+            38.6353,
+            -75.0012
+          ],
+          [
+            38.644,
+            -75.001
+          ],
+          [
+            38.6714,
+            -75.0031
+          ],
+          [
+            38.6911,
+            -75.0064
+          ],
+          [
+            38.7013,
+            -75.009
+          ],
+          [
+            38.7178,
+            -75.0104
+          ],
+          [
+            38.751,
+            -75.0164
+          ],
+          [
+            38.7738,
+            -75.0174
+          ],
+          [
+            38.7875,
+            -75.0212
+          ],
+          [
+            38.7911,
+            -75.0167
+          ],
+          [
+            39.0556,
+            -75.1684
+          ],
+          [
+            39.1816,
+            -75.2683
+          ],
+          [
+            39.2705,
+            -75.3462
+          ],
+          [
+            39.4556,
+            -75.5604
+          ],
+          [
+            39.4831,
+            -75.5634
+          ],
+          [
+            39.4958,
+            -75.559
+          ],
+          [
+            39.4981,
+            -75.5279
+          ],
+          [
+            39.4997,
+            -75.5272
+          ],
+          [
+            39.5012,
+            -75.5292
+          ],
+          [
+            39.5046,
+            -75.5301
+          ],
+          [
+            39.5105,
+            -75.53
+          ],
+          [
+            39.5124,
+            -75.5298
+          ],
+          [
+            39.517,
+            -75.5272
+          ],
+          [
+            39.5196,
+            -75.5282
+          ],
+          [
+            39.5262,
+            -75.5267
+          ],
+          [
+            39.5341,
+            -75.5271
+          ],
+          [
+            39.5357,
+            -75.5279
+          ],
+          [
+            39.5374,
+            -75.5317
+          ],
+          [
+            39.5412,
+            -75.5337
+          ],
+          [
+            39.5552,
+            -75.5196
+          ],
+          [
+            39.568,
+            -75.5116
+          ],
+          [
+            39.5777,
+            -75.5126
+          ],
+          [
+            39.5808,
+            -75.5152
+          ],
+          [
+            39.5832,
+            -75.5198
+          ],
+          [
+            39.5843,
+            -75.5275
+          ],
+          [
+            39.5888,
+            -75.5318
+          ],
+          [
+            39.592,
+            -75.5372
+          ],
+          [
+            39.5937,
+            -75.5377
+          ],
+          [
+            39.5945,
+            -75.5424
+          ],
+          [
+            39.6007,
+            -75.5505
+          ],
+          [
+            39.6019,
+            -75.5537
+          ],
+          [
+            39.6094,
+            -75.5577
+          ],
+          [
+            39.6122,
+            -75.557
+          ],
+          [
+            39.6227,
+            -75.5599
+          ],
+          [
+            39.6296,
+            -75.5591
+          ],
+          [
+            39.6349,
+            -75.5558
+          ],
+          [
+            39.6377,
+            -75.5508
+          ],
+          [
+            39.6377,
+            -75.5491
+          ],
+          [
+            39.6461,
+            -75.5416
+          ],
+          [
+            39.6472,
+            -75.5355
+          ],
+          [
+            39.6489,
+            -75.533
+          ],
+          [
+            39.6538,
+            -75.5276
+          ],
+          [
+            39.6557,
+            -75.5271
+          ],
+          [
+            39.6607,
+            -75.5228
+          ],
+          [
+            39.6656,
+            -75.5168
+          ],
+          [
+            39.6716,
+            -75.5128
+          ],
+          [
+            39.6862,
+            -75.5092
+          ],
+          [
+            39.6867,
+            -75.5102
+          ],
+          [
+            39.6938,
+            -75.51
+          ],
+          [
+            39.6972,
+            -75.5073
+          ],
+          [
+            39.7012,
+            -75.4969
+          ],
+          [
+            39.7044,
+            -75.4958
+          ],
+          [
+            39.7101,
+            -75.4917
+          ],
+          [
+            39.711,
+            -75.492
+          ],
+          [
+            39.7158,
+            -75.4869
+          ],
+          [
+            39.716,
+            -75.4838
+          ],
+          [
+            39.7147,
+            -75.4831
+          ],
+          [
+            39.714,
+            -75.479
+          ],
+          [
+            39.7153,
+            -75.4785
+          ],
+          [
+            39.7158,
+            -75.4772
+          ],
+          [
+            39.7206,
+            -75.4764
+          ],
+          [
+            39.7257,
+            -75.4772
+          ],
+          [
+            39.7313,
+            -75.4754
+          ],
+          [
+            39.7336,
+            -75.4762
+          ],
+          [
+            39.7342,
+            -75.4751
+          ],
+          [
+            39.7423,
+            -75.4707
+          ],
+          [
+            39.7432,
+            -75.4693
+          ],
+          [
+            39.7574,
+            -75.4634
+          ],
+          [
+            39.7617,
+            -75.4634
+          ],
+          [
+            39.766,
+            -75.4598
+          ],
+          [
+            39.7667,
+            -75.4558
+          ],
+          [
+            39.7685,
+            -75.453
+          ],
+          [
+            39.7736,
+            -75.4474
+          ],
+          [
+            39.7744,
+            -75.4485
+          ],
+          [
+            39.7766,
+            -75.4471
+          ],
+          [
+            39.7836,
+            -75.438
+          ],
+          [
+            39.7962,
+            -75.4053
+          ],
+          [
+            39.8041,
+            -75.4184
+          ],
+          [
+            39.8119,
+            -75.4334
+          ],
+          [
+            39.824,
+            -75.4634
+          ],
+          [
+            39.8327,
+            -75.4953
+          ],
+          [
+            39.8359,
+            -75.5123
+          ],
+          [
+            39.8382,
+            -75.5309
+          ],
+          [
+            39.8395,
+            -75.5641
+          ],
+          [
+            39.8372,
+            -75.5973
+          ],
+          [
+            39.8318,
+            -75.6285
+          ],
+          [
+            39.8229,
+            -75.6588
+          ],
+          [
+            39.8161,
+            -75.6757
+          ],
+          [
+            39.8092,
+            -75.6899
+          ],
+          [
+            39.7996,
+            -75.7064
+          ],
+          [
+            39.7895,
+            -75.7206
+          ],
+          [
+            39.7739,
+            -75.7385
+          ],
+          [
+            39.7579,
+            -75.7527
+          ],
+          [
+            39.741,
+            -75.7643
+          ],
+          [
+            39.7222,
+            -75.7738
+          ],
+          [
+            39.7222,
+            -75.7886
+          ],
+          [
+            39.6598,
+            -75.789
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "eastern-shore",
+      "name": "Eastern Shore MD & VA",
+      "files": [
+        {
+          "layer": "addresses",
+          "set": "nad",
+          "rank": 1,
+          "path": "eastern-shore/addresses-nad-a32591ec0a0b.bin",
+          "bytes": 1938014,
+          "sha256": "a32591ec0a0b607f7a4ffee32c7ca1e89a5fc20fa3f7b99866b2a5fe77ff8111",
+          "region": "Eastern Shore MD & VA",
+          "source": "US DOT National Address Database (compiled September 30, 2026)",
+          "newest": "2026-08-27",
+          "fetched": "2026-12-22 21:48",
+          "built": "2026-12-23"
+        },
+        {
+          "layer": "addresses",
+          "set": "vgin",
+          "rank": 2,
+          "path": "eastern-shore/addresses-vgin-1f2b5212f9fc.bin",
+          "bytes": 4860,
+          "sha256": "1f2b5212f9fc725685f5aaec70a99c013ad17a64c53488f003031893ef8e3d03",
+          "region": "Eastern Shore MD & VA",
+          "source": "Virginia Address Points, Virginia Geographic Information Network (VGIN): only those the \"nad\" file lacks",
+          "newest": "2026-08-14",
+          "fetched": "2026-12-23 17:52",
+          "built": "2026-12-25"
+        },
+        {
+          "layer": "controls",
+          "set": "osm",
+          "rank": 1,
+          "path": "eastern-shore/controls-osm-50aaa4fc3485.bin",
+          "bytes": 20462,
+          "sha256": "50aaa4fc34858edda6f1dd60c9af49494a810660e423312608719391617912bb",
+          "region": "Eastern Shore MD & VA",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-fd37f396cd45.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-23"
+        },
+        {
+          "layer": "golf",
+          "set": "osm",
+          "rank": 1,
+          "path": "eastern-shore/golf-osm-d70ac327d457.bin",
+          "bytes": 65466,
+          "sha256": "d70ac327d4573af0aa68504f4179990939fbce41bd62cfb4c82b24b3a5cbc987",
+          "region": "Eastern Shore MD & VA",
+          "source": "OpenStreetMap",
+          "fetched": "2026-11-24",
+          "newest": "2026-11-24",
+          "built": "2026-12-26"
+        },
+        {
+          "layer": "golf",
+          "set": "state",
+          "rank": 2,
+          "path": "eastern-shore/golf-state-d8771e53f965.bin",
+          "bytes": 2869,
+          "sha256": "d8771e53f9656deb017232349331ff67d3f4c5cec3c667df43aadcb9ca2db6ad",
+          "region": "Eastern Shore MD & VA",
+          "source": "Maryland Sports (MD iMAP) and the Census Bureau",
+          "fetched": "2026-12-23",
+          "newest": "2026-12-23",
+          "built": "2026-12-24"
+        },
+        {
+          "layer": "land",
+          "set": "states",
+          "rank": 1,
+          "path": "eastern-shore/land-states-33530f0c134d.bin",
+          "bytes": 444065,
+          "sha256": "33530f0c134df78583d9bd25696965fcb5d4f6808b0b16e6fd5743f0c59ad787",
+          "region": "Eastern Shore MD & VA",
+          "source": "Maryland DNR, the counties and MD iMAP; Virginia's public parcels (VGIN, Accomack and Northampton counties); the wildlife areas' names: Virginia Department of Wildlife Resources, WMAs (2026-12-23)",
+          "fetched": "2026-12-23",
+          "newest": "2026-12-23",
+          "built": "2026-12-24"
+        },
+        {
+          "layer": "land",
+          "set": "padus",
+          "rank": 2,
+          "path": "eastern-shore/land-padus-37be5b0a47ef.bin",
+          "bytes": 320750,
+          "sha256": "37be5b0a47ef70016d209e866d59e65f5e4b2b6749d318eaab2e381e0c8ed1fa",
+          "region": "Eastern Shore MD & VA",
+          "source": "USGS PAD-US 4.1",
+          "fetched": "2025-03",
+          "newest": "2025-03",
+          "built": "2026-12-23"
+        },
+        {
+          "layer": "places",
+          "set": "osm",
+          "rank": 1,
+          "path": "eastern-shore/places-osm-4ec6a34cb4cc.bin",
+          "bytes": 578651,
+          "sha256": "4ec6a34cb4cc3124884325270c9cc18799581ec4dac61d62d418ef51c964576b",
+          "region": "Eastern Shore MD & VA",
+          "format": 2,
+          "source": "OpenStreetMap (2026-11-24)",
+          "newest": "2026-11-24",
+          "built": "2026-12-26",
+          "listings": 10936
+        },
+        {
+          "layer": "places",
+          "set": "ours",
+          "rank": 1,
+          "path": "eastern-shore/places-ours-bdad21245d52.bin",
+          "bytes": 1673846,
+          "sha256": "bdad21245d52c19ee73b8644911de6d90c4403d51867aa47810e6b301f2fa7f7",
+          "region": "Eastern Shore MD & VA",
+          "format": 2,
+          "source": "Overture Maps Foundation, Places (release 2026-11-18.0); All The Places (2026-12-05)",
+          "newest": "2026-12-05",
+          "built": "2026-12-24",
+          "listings": 23291
+        },
+        {
+          "layer": "places",
+          "set": "states",
+          "rank": 2,
+          "path": "eastern-shore/places-states-c8453d2eca91.bin",
+          "bytes": 52316,
+          "sha256": "c8453d2eca91629651ef1d5469c27570a5256a6955c45684a4ddc7f447161337",
+          "region": "Eastern Shore MD & VA",
+          "source": "Maryland DNR, Water Access Sites (2026-12-23); Maryland DNR, Public Angler Access Sites (2026-12-23); Accomack County, Public Access Sites (2026-12-23); Maryland Department of Transportation, Roadside Historical Markers (2026-12-23); Maryland Historical Trust, National Register of Historic Places (2026-12-23); Maryland DNR, Chesapeake Forest parking (2026-12-23); Maryland DNR, Pocomoke State Forest parking (2026-12-23); Maryland DNR, Public Parking (2026-12-23); Maryland DNR, General Points of Interest (2026-12-23); Maryland DNR, Shelters and Pavilions (2026-12-23); Maryland DNR, Restrooms and Comfort Stations (2026-12-23); Maryland DNR, Campsites (2026-12-23); Maryland DNR, Equestrian Trail Head Parking (2026-12-23); US Fish and Wildlife Service, refuge property points (2026-12-23); Virginia Department of Wildlife Resources, WMA Features (2026-12-23); Virginia Department of Wildlife Resources, Birding and Wildlife Trail (2026-12-23); Virginia Department of Historic Resources, Highway Markers (2026-12-23)",
+          "newest": "2026-12-23",
+          "built": "2026-12-26"
+        },
+        {
+          "layer": "places",
+          "set": "osm-play",
+          "rank": 3,
+          "path": "eastern-shore/places-osm-play-9ee7fbe04331.bin",
+          "bytes": 12337,
+          "sha256": "9ee7fbe04331a4015f2e801430b143e4bf93e36a9a606a8970a443a3bd949e46",
+          "region": "Eastern Shore MD & VA",
+          "source": "OpenStreetMap (2026-11-24)",
+          "newest": "2026-11-24",
+          "built": "2026-12-24"
+        },
+        {
+          "layer": "places",
+          "set": "compiled",
+          "rank": 4,
+          "path": "eastern-shore/places-compiled-a2d42b4e0aa5.bin",
+          "bytes": 1100,
+          "sha256": "a2d42b4e0aa5f75b331d3b757b06d67cb9d7a97b6fcc1bf8acae7b9e05314120",
+          "region": "Eastern Shore MD & VA",
+          "source": "Compiled by Leadline from Northampton County's public pages on boat ramps, fishing piers and kayak launches (2026-12-26)",
+          "newest": "2026-12-26",
+          "built": "2026-12-26"
+        },
+        {
+          "layer": "roads",
+          "set": "osm",
+          "rank": 1,
+          "path": "eastern-shore/roads-osm-fd37f396cd45.bin",
+          "bytes": 4902496,
+          "sha256": "fd37f396cd45f62f24a7c3412baedd6f3c07f467c705b46031dd6235b9630cb9",
+          "region": "Eastern Shore MD & VA",
+          "source": "OpenStreetMap (2026-11-24)",
+          "area": "the map tiles within 10 km of a MD,VA address (National Address Database)",
+          "simplify_m": 0.5,
+          "newest": "2026-11-24",
+          "built": "2026-12-23"
+        },
+        {
+          "layer": "turns",
+          "set": "osm",
+          "rank": 1,
+          "path": "eastern-shore/turns-osm-cb714f54eda3.bin",
+          "bytes": 21840,
+          "sha256": "cb714f54eda348709a2c4a386116b4a25f4afbfa7d3a3e46bdd91214746d234d",
+          "region": "Eastern Shore MD & VA",
+          "source": "OpenStreetMap (2026-11-24)",
+          "roads": "roads-osm-fd37f396cd45.bin",
+          "newest": "2026-11-24",
+          "built": "2026-12-23"
+        }
+      ],
+      "outline": [
+        [
+          [
+            37.8899,
+            -76.2357
+          ],
+          [
+            38.0772,
+            -76.1997
+          ],
+          [
+            38.2995,
+            -76.3157
+          ],
+          [
+            38.3867,
+            -76.3357
+          ],
+          [
+            38.4915,
+            -76.4168
+          ],
+          [
+            38.501,
+            -76.4229
+          ],
+          [
+            38.5051,
+            -76.4247
+          ],
+          [
+            38.7046,
+            -76.4594
+          ],
+          [
+            38.7136,
+            -76.4598
+          ],
+          [
+            38.8357,
+            -76.4353
+          ],
+          [
+            38.8962,
+            -76.4132
+          ],
+          [
+            39.0,
+            -76.367
+          ],
+          [
+            39.0474,
+            -76.3525
+          ],
+          [
+            39.0563,
+            -76.351
+          ],
+          [
+            39.1259,
+            -76.3511
+          ],
+          [
+            39.1517,
+            -76.3486
+          ],
+          [
+            39.258,
+            -76.2715
+          ],
+          [
+            39.317,
+            -76.2276
+          ],
+          [
+            39.3554,
+            -76.1689
+          ],
+          [
+            39.3791,
+            -76.1424
+          ],
+          [
+            39.3859,
+            -76.1327
+          ],
+          [
+            39.3899,
+            -76.1245
+          ],
+          [
+            39.3987,
+            -76.0962
+          ],
+          [
+            39.4038,
+            -76.0833
+          ],
+          [
+            39.4109,
+            -76.07
+          ],
+          [
+            39.418,
+            -76.0597
+          ],
+          [
+            39.4246,
+            -76.0523
+          ],
+          [
+            39.4328,
+            -76.0458
+          ],
+          [
+            39.4416,
+            -76.0412
+          ],
+          [
+            39.4542,
+            -76.0371
+          ],
+          [
+            39.4659,
+            -76.0356
+          ],
+          [
+            39.4739,
+            -76.0364
+          ],
+          [
+            39.4864,
+            -76.0391
+          ],
+          [
+            39.5001,
+            -76.0443
+          ],
+          [
+            39.5087,
+            -76.0498
+          ],
+          [
+            39.5256,
+            -76.0636
+          ],
+          [
+            39.5557,
+            -76.0844
+          ],
+          [
+            39.559,
+            -76.0884
+          ],
+          [
+            39.5637,
+            -76.0915
+          ],
+          [
+            39.5679,
+            -76.0926
+          ],
+          [
+            39.5737,
+            -76.0925
+          ],
+          [
+            39.5861,
+            -76.1083
+          ],
+          [
+            39.6027,
+            -76.1247
+          ],
+          [
+            39.6127,
+            -76.1334
+          ],
+          [
+            39.615,
+            -76.1364
+          ],
+          [
+            39.6203,
+            -76.147
+          ],
+          [
+            39.6251,
+            -76.1509
+          ],
+          [
+            39.6305,
+            -76.1526
+          ],
+          [
+            39.6384,
+            -76.1568
+          ],
+          [
+            39.6478,
+            -76.1589
+          ],
+          [
+            39.6505,
+            -76.1609
+          ],
+          [
+            39.6612,
+            -76.1731
+          ],
+          [
+            39.666,
+            -76.1839
+          ],
+          [
+            39.6727,
+            -76.1944
+          ],
+          [
+            39.697,
+            -76.2195
+          ],
+          [
+            39.7091,
+            -76.2293
+          ],
+          [
+            39.7213,
+            -76.2332
+          ],
+          [
+            39.7222,
+            -75.7886
+          ],
+          [
+            39.65,
+            -75.7887
+          ],
+          [
+            39.1435,
+            -75.7477
+          ],
+          [
+            38.4601,
+            -75.6937
+          ],
+          [
+            38.4568,
+            -75.6019
+          ],
+          [
+            38.4525,
+            -75.4169
+          ],
+          [
+            38.4512,
+            -75.2321
+          ],
+          [
+            38.4513,
+            -74.9852
+          ],
+          [
+            38.4356,
+            -74.9862
+          ],
+          [
+            38.3981,
+            -74.9937
+          ],
+          [
+            38.3498,
+            -75.0084
+          ],
+          [
+            38.3195,
+            -75.0211
+          ],
+          [
+            38.3071,
+            -75.0248
+          ],
+          [
+            38.2992,
+            -75.0294
+          ],
+          [
+            38.2944,
+            -75.0333
+          ],
+          [
+            38.2877,
+            -75.0409
+          ],
+          [
+            38.2838,
+            -75.0467
+          ],
+          [
+            38.2765,
+            -75.0485
+          ],
+          [
+            38.2608,
+            -75.0541
+          ],
+          [
+            38.2413,
+            -75.0634
+          ],
+          [
+            38.2059,
+            -75.0822
+          ],
+          [
+            38.1734,
+            -75.096
+          ],
+          [
+            38.1392,
+            -75.1089
+          ],
+          [
+            38.1156,
+            -75.1166
+          ],
+          [
+            38.0962,
+            -75.1246
+          ],
+          [
+            38.0849,
+            -75.1303
+          ],
+          [
+            38.0635,
+            -75.1428
+          ],
+          [
+            38.0297,
+            -75.1663
+          ],
+          [
+            38.0278,
+            -75.1664
+          ],
+          [
+            38.0275,
+            -75.2118
+          ],
+          [
+            37.8622,
+            -75.3313
+          ],
+          [
+            37.8332,
+            -75.3667
+          ],
+          [
+            37.8377,
+            -75.4023
+          ],
+          [
+            37.8474,
+            -75.428
+          ],
+          [
+            37.7783,
+            -75.4937
+          ],
+          [
+            37.6778,
+            -75.5466
+          ],
+          [
+            37.6206,
+            -75.5701
+          ],
+          [
+            37.576,
+            -75.569
+          ],
+          [
+            37.4806,
+            -75.6324
+          ],
+          [
+            37.4568,
+            -75.622
+          ],
+          [
+            37.4254,
+            -75.6435
+          ],
+          [
+            37.3635,
+            -75.6824
+          ],
+          [
+            37.2864,
+            -75.7457
+          ],
+          [
+            37.2404,
+            -75.7633
+          ],
+          [
+            37.1825,
+            -75.7906
+          ],
+          [
+            37.0992,
+            -75.8823
+          ],
+          [
+            37.0785,
+            -75.9279
+          ],
+          [
+            37.001,
+            -75.9501
+          ],
+          [
+            37.0133,
+            -75.9997
+          ],
+          [
+            37.0409,
+            -76.1339
+          ],
+          [
+            37.3751,
+            -76.1372
+          ],
+          [
+            37.5426,
+            -76.1408
+          ],
+          [
+            37.6251,
+            -76.1615
+          ],
+          [
+            37.6251,
+            -76.1626
+          ],
+          [
+            37.8751,
+            -76.2337
+          ],
+          [
+            37.8865,
+            -76.2366
+          ],
+          [
+            37.8899,
+            -76.2357
+          ]
+        ]
+      ]
+    }
+  ],
+  "updated": "2026-12-26"
+}
